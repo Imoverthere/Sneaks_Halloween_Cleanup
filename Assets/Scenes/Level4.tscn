@@ -16,7 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://cex1pxrckw5f8" path="res://Assets/Scripts/coin.tscn" id="13_ej3ih"]
 [ext_resource type="PackedScene" uid="uid://ckukacbx438an" path="res://Interactable/checkpoint.tscn" id="14_n350r"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1pqhb"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n350r"]
 texture = ExtResource("4_afiiu")
 1:0/0 = 0
 1:0/0/terrain_set = 0
@@ -334,7 +334,7 @@ terrain_set_0/terrain_0/name = "one_way_ground"
 terrain_set_0/terrain_0/color = Color(0.6253345, 0.23126993, 0.3064763, 1)
 terrain_set_0/terrain_1/name = "ground"
 terrain_set_0/terrain_1/color = Color(0.2595025, 0.42262048, 0.7873153, 1)
-sources/0 = SubResource("TileSetAtlasSource_1pqhb")
+sources/0 = SubResource("TileSetAtlasSource_n350r")
 
 [node name="Level4" type="Node2D" unique_id=1726331328]
 
@@ -518,69 +518,69 @@ use_parent_material = true
 position = Vector2(-1, 0)
 tile_set = SubResource("TileSet_7dy2j")
 
-[node name="Player" parent="TileLayers" unique_id=1023615984 instance=ExtResource("5_psbrp")]
-position = Vector2(67, -3)
+[node name="Player" parent="." unique_id=1023615984 instance=ExtResource("5_psbrp")]
+position = Vector2(66, -3)
 jump_power = 8.5
 
-[node name="GhostPlatform" parent="TileLayers" unique_id=1409917369 instance=ExtResource("7_vpc0j")]
-position = Vector2(156, -173)
+[node name="GhostPlatform4" parent="." unique_id=1409917369 instance=ExtResource("7_vpc0j")]
+position = Vector2(155, -173)
 
-[node name="GhostPlatform2" parent="TileLayers" unique_id=1380384691 instance=ExtResource("7_vpc0j")]
-position = Vector2(472, -220)
+[node name="GhostPlatform5" parent="." unique_id=1380384691 instance=ExtResource("7_vpc0j")]
+position = Vector2(471, -220)
 
-[node name="GhostPlatform3" parent="TileLayers" unique_id=2009260397 instance=ExtResource("7_vpc0j")]
-position = Vector2(83, -347)
+[node name="GhostPlatform6" parent="." unique_id=2009260397 instance=ExtResource("7_vpc0j")]
+position = Vector2(82, -347)
 
-[node name="GhostPlatform4" parent="TileLayers" unique_id=1751863525 instance=ExtResource("7_vpc0j")]
-position = Vector2(47, -347)
+[node name="GhostPlatform7" parent="." unique_id=1751863525 instance=ExtResource("7_vpc0j")]
+position = Vector2(46, -347)
 
-[node name="GhostPlatform5" parent="TileLayers" unique_id=2135662378 instance=ExtResource("7_vpc0j")]
-position = Vector2(542, -267)
+[node name="GhostPlatform8" parent="." unique_id=2135662378 instance=ExtResource("7_vpc0j")]
+position = Vector2(541, -267)
 
-[node name="GhostPlatform6" parent="TileLayers" unique_id=1578907675 instance=ExtResource("7_vpc0j")]
-position = Vector2(620, -286)
+[node name="GhostPlatform9" parent="." unique_id=1578907675 instance=ExtResource("7_vpc0j")]
+position = Vector2(619, -286)
 
-[node name="GhostPlatform7" parent="TileLayers" unique_id=414372467 instance=ExtResource("7_vpc0j")]
-position = Vector2(655, -286)
+[node name="GhostPlatform10" parent="." unique_id=414372467 instance=ExtResource("7_vpc0j")]
+position = Vector2(654, -286)
 
-[node name="GhostPlatform8" parent="TileLayers" unique_id=1761390999 instance=ExtResource("7_vpc0j")]
-position = Vector2(692, -286)
+[node name="GhostPlatform11" parent="." unique_id=1761390999 instance=ExtResource("7_vpc0j")]
+position = Vector2(691, -286)
 
-[node name="GhostPlatform9" parent="TileLayers" unique_id=65836760 instance=ExtResource("7_vpc0j")]
-position = Vector2(729, -286)
+[node name="GhostPlatform12" parent="." unique_id=65836760 instance=ExtResource("7_vpc0j")]
+position = Vector2(728, -286)
 
-[node name="GhostPlatform10" parent="TileLayers" unique_id=691384806 instance=ExtResource("7_vpc0j")]
-position = Vector2(782, -251)
+[node name="GhostPlatform13" parent="." unique_id=691384806 instance=ExtResource("7_vpc0j")]
+position = Vector2(781, -251)
 
-[node name="GhostPlatform11" parent="TileLayers" unique_id=2047438736 instance=ExtResource("7_vpc0j")]
-position = Vector2(908, -179)
+[node name="GhostPlatform14" parent="." unique_id=2047438736 instance=ExtResource("7_vpc0j")]
+position = Vector2(907, -179)
 
-[node name="GhostPlatform12" parent="TileLayers" unique_id=1589772025 instance=ExtResource("7_vpc0j")]
-position = Vector2(640, -421)
+[node name="GhostPlatform15" parent="." unique_id=1589772025 instance=ExtResource("7_vpc0j")]
+position = Vector2(639, -421)
 
-[node name="GhostPlatform13" parent="TileLayers" unique_id=531850984 instance=ExtResource("7_vpc0j")]
-position = Vector2(1078, -273)
+[node name="GhostPlatform16" parent="." unique_id=531850984 instance=ExtResource("7_vpc0j")]
+position = Vector2(1077, -273)
 
-[node name="Goal" parent="TileLayers" unique_id=1881132559 instance=ExtResource("8_afiiu")]
-position = Vector2(620, -38)
+[node name="Goal" parent="." unique_id=1881132559 instance=ExtResource("8_afiiu")]
+position = Vector2(619, -38)
 
-[node name="Spikes" parent="TileLayers" unique_id=1366688786 instance=ExtResource("9_psbrp")]
-position = Vector2(285, -7)
+[node name="Spikes5" parent="." unique_id=1366688786 instance=ExtResource("9_psbrp")]
+position = Vector2(284, -7)
 
-[node name="Spikes2" parent="TileLayers" unique_id=1676136543 instance=ExtResource("9_psbrp")]
-position = Vector2(179, -7)
+[node name="Spikes6" parent="." unique_id=1676136543 instance=ExtResource("9_psbrp")]
+position = Vector2(178, -7)
 
-[node name="Enemy_1" parent="TileLayers" unique_id=1705470891 instance=ExtResource("11_n350r")]
-position = Vector2(952, -312)
+[node name="Enemy_10" parent="." unique_id=1705470891 instance=ExtResource("11_n350r")]
+position = Vector2(951, -312)
 
-[node name="Enemy_2" parent="TileLayers" unique_id=1549917555 instance=ExtResource("11_n350r")]
-position = Vector2(803, -535)
+[node name="Enemy_11" parent="." unique_id=1549917555 instance=ExtResource("11_n350r")]
+position = Vector2(802, -535)
 
-[node name="FallingSpike" parent="TileLayers" unique_id=1830658955 instance=ExtResource("12_dudrf")]
-position = Vector2(724, -492)
+[node name="FallingSpike7" parent="." unique_id=1830658955 instance=ExtResource("12_dudrf")]
+position = Vector2(723, -492)
 
-[node name="GhostPlatform14" parent="TileLayers" unique_id=1390089696 instance=ExtResource("7_vpc0j")]
-position = Vector2(507, -463)
+[node name="GhostPlatform17" parent="." unique_id=1390089696 instance=ExtResource("7_vpc0j")]
+position = Vector2(506, -463)
 
 [node name="GhostPlatform" parent="." unique_id=387499873 instance=ExtResource("7_vpc0j")]
 position = Vector2(364, -578)
