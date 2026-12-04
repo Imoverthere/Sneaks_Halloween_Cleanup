@@ -14,7 +14,6 @@
 [ext_resource type="PackedScene" uid="uid://cnbgb07pms7h4" path="res://Assets/Scripts/pumpkin.tscn" id="8_36a6p"]
 [ext_resource type="PackedScene" uid="uid://ckukacbx438an" path="res://Interactable/checkpoint.tscn" id="9_4n82j"]
 [ext_resource type="PackedScene" uid="uid://svum3w88leki" path="res://Assets/Scripts/enemy_1.tscn" id="11_1y44v"]
-[ext_resource type="PackedScene" uid="uid://cgi7kgw62hrms" path="res://Interactable/health_up.tscn" id="12_2lehd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2hgn7"]
 texture = ExtResource("3_q8l02")
@@ -593,20 +592,8 @@ position = Vector2(146, -8)
 [node name="Enemy_2" parent="." unique_id=1931120797 instance=ExtResource("11_1y44v")]
 position = Vector2(-112, -106)
 
-[node name="HealthUp" parent="." unique_id=2032974459 instance=ExtResource("12_2lehd")]
-position = Vector2(-50, -7)
-
 [node name="Goal" parent="." unique_id=1881132559 instance=ExtResource("7_nri1o")]
 position = Vector2(191, -39)
-
-[node name="HealthUp2" parent="." unique_id=1401098355 instance=ExtResource("12_2lehd")]
-position = Vector2(150, -9)
-
-[node name="HealthUp3" parent="." unique_id=808770627 instance=ExtResource("12_2lehd")]
-position = Vector2(-34, -105)
-
-[node name="HealthUp4" parent="." unique_id=443899939 instance=ExtResource("12_2lehd")]
-position = Vector2(307, -8)
 
 [node name="Coin" parent="." unique_id=1125003862 instance=ExtResource("8_3ccyd")]
 position = Vector2(328, -13)

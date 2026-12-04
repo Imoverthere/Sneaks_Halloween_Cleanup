@@ -1,8 +1,6 @@
 extends CharacterBody2D
 class_name PlayerController
 
-signal health_changed(new_health: int)
-
 @export var speed = 10.0
 @export var acceleration: float = 600
 @export var jump_power = 10.0
@@ -26,7 +24,7 @@ func _ready():
 	GameManager.damage_taken = 0
 	health = max_health
 	GameManager.player = self
-	health_changed.emit(health)
+	GameManager.health_changed.emit(health)
 	
 
 func _physics_process(delta: float) -> void:
@@ -89,7 +87,7 @@ func take_damage(damage_amount : int):
 		iframes()
 		GameManager.damage_taken += 1
 		health -= damage_amount
-		health_changed.emit(health)
+		GameManager.health_changed.emit(health)
 	if health <= 0:
 		die()
 		
@@ -102,7 +100,7 @@ func iframes():
 
 func die():
 	GameManager.respawn_player()
-	health_changed.emit(health)
+	GameManager.health_changed.emit(health)
 	
 func _input(event):
 	if event.is_action_pressed("down") && is_on_floor():
