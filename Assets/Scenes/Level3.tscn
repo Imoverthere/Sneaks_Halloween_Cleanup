@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://cex1pxrckw5f8" path="res://Assets/Scripts/coin.tscn" id="5_h8551"]
 [ext_resource type="PackedScene" uid="uid://svum3w88leki" path="res://Assets/Scripts/enemy_1.tscn" id="5_rr0mt"]
 [ext_resource type="PackedScene" uid="uid://ddmt8c7maqsqr" path="res://Assets/Scenes/player.tscn" id="6_jlv3j"]
+[ext_resource type="Texture2D" uid="uid://dvcrkfqf81am7" path="res://Assets/Sprites/Hitless.png" id="6_opges"]
 [ext_resource type="PackedScene" uid="uid://cgi7kgw62hrms" path="res://Interactable/health_up.tscn" id="7_qb27v"]
 [ext_resource type="PackedScene" uid="uid://21qufx0y53x7" path="res://Interactable/falling_spike.tscn" id="8_h8551"]
 [ext_resource type="PackedScene" uid="uid://bp6abhy2h8wud" path="res://Interactable/goal.tscn" id="11_jlv3j"]
@@ -344,19 +345,20 @@ script = ExtResource("1_8ff67")
 process_mode = 3
 script = ExtResource("2_jsc5y")
 
-[node name="CoinIcon" type="TextureRect" parent="UIManager" unique_id=1270430654]
-anchors_preset = -1
-offset_right = 128.0
-offset_bottom = 128.0
-texture = ExtResource("3_37jq5")
+[node name="HealthIcon" type="TextureRect" parent="UIManager" unique_id=1751280224]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 31.0
+offset_bottom = 34.0
+texture = ExtResource("6_opges")
 
-[node name="CoinDisplay" type="Label" parent="UIManager" unique_id=2125775001]
-offset_left = 33.0
-offset_top = 3.0
-offset_right = 73.0
-offset_bottom = 26.0
-scale = Vector2(2, 2)
+[node name="HealthDisplay" type="Label" parent="UIManager" unique_id=1474403111]
+offset_left = 36.0
+offset_top = 1.0
+offset_right = 76.0
+offset_bottom = 33.0
 theme_override_fonts/font = ExtResource("4_opges")
+theme_override_font_sizes/font_size = 33
 text = "0"
 
 [node name="PumpkinIcon" type="TextureRect" parent="UIManager" unique_id=395067508]
@@ -371,6 +373,22 @@ offset_left = 85.0
 offset_top = 3.0
 offset_right = 125.0
 offset_bottom = 29.0
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("4_opges")
+text = "0"
+
+[node name="CoinIcon" type="TextureRect" parent="UIManager" unique_id=1270430654]
+anchors_preset = -1
+offset_left = 117.0
+offset_right = 245.0
+offset_bottom = 128.0
+texture = ExtResource("3_37jq5")
+
+[node name="CoinDisplay" type="Label" parent="UIManager" unique_id=2125775001]
+offset_left = 150.0
+offset_top = 3.0
+offset_right = 190.0
+offset_bottom = 26.0
 scale = Vector2(2, 2)
 theme_override_fonts/font = ExtResource("4_opges")
 text = "0"

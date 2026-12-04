@@ -3,6 +3,7 @@ extends Node
 signal gained_coins(total_coins: int) # Emit total_coins so UI stays synced
 signal level_beaten()
 signal pumpkins_destroyed
+signal health_changed(new_health: int)
 
 var total_coins : int = 0 # Persists across all levels
 var coins : int = 0       # Tracks coins collected in the current level
@@ -11,7 +12,7 @@ var current_checkpoint : Checkpoint
 var pause_menu
 var win_screen
 var score_label
-var can_double_jump : bool = true
+var can_double_jump : bool = false
 
 var player: PlayerController
 var damage_taken = 0
