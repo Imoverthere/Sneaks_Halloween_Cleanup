@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://ckukacbx438an" path="res://Interactable/checkpoint.tscn" id="4_bftx2"]
 [ext_resource type="FontFile" uid="uid://p3t0ggwmpt1q" path="res://Assets/Fonts/Cairopixel.ttf" id="4_opges"]
 [ext_resource type="PackedScene" uid="uid://s6bqfxayf6yn" path="res://Assets/Scripts/spikes.tscn" id="4_qb27v"]
+[ext_resource type="Texture2D" uid="uid://dn5o53wdxl7dv" path="res://Assets/Sprites/pumpkin.png" id="5_37jq5"]
 [ext_resource type="PackedScene" uid="uid://cex1pxrckw5f8" path="res://Assets/Scripts/coin.tscn" id="5_h8551"]
 [ext_resource type="PackedScene" uid="uid://svum3w88leki" path="res://Assets/Scripts/enemy_1.tscn" id="5_rr0mt"]
 [ext_resource type="PackedScene" uid="uid://ddmt8c7maqsqr" path="res://Assets/Scenes/player.tscn" id="6_jlv3j"]
@@ -336,6 +337,7 @@ terrain_set_0/terrain_1/color = Color(0.2595025, 0.42262048, 0.7873153, 1)
 sources/0 = SubResource("TileSetAtlasSource_niqf0")
 
 [node name="Level3" type="Node2D" unique_id=1312141175]
+position = Vector2(142, 385)
 script = ExtResource("1_8ff67")
 
 [node name="UIManager" type="CanvasLayer" parent="." unique_id=1007485821]
@@ -353,6 +355,22 @@ offset_left = 33.0
 offset_top = 3.0
 offset_right = 73.0
 offset_bottom = 26.0
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("4_opges")
+text = "0"
+
+[node name="PumpkinIcon" type="TextureRect" parent="UIManager" unique_id=395067508]
+offset_left = 53.0
+offset_top = 3.0
+offset_right = 156.0
+offset_bottom = 56.0
+texture = ExtResource("5_37jq5")
+
+[node name="PumpkinDisplay" type="Label" parent="UIManager" unique_id=612247576]
+offset_left = 85.0
+offset_top = 3.0
+offset_right = 125.0
+offset_bottom = 29.0
 scale = Vector2(2, 2)
 theme_override_fonts/font = ExtResource("4_opges")
 text = "0"

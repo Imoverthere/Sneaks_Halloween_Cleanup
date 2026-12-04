@@ -6,6 +6,7 @@
 [ext_resource type="FontFile" uid="uid://p3t0ggwmpt1q" path="res://Assets/Fonts/Cairopixel.ttf" id="4_apo3s"]
 [ext_resource type="Texture2D" uid="uid://ntb0befljsre" path="res://Assets/Sprites/tiles_1.png" id="4_bqf80"]
 [ext_resource type="Texture2D" uid="uid://boekk4jfelj2g" path="res://Assets/Sprites/tiles_2.png" id="4_rpjkb"]
+[ext_resource type="Texture2D" uid="uid://dn5o53wdxl7dv" path="res://Assets/Sprites/pumpkin.png" id="5_qm2ms"]
 [ext_resource type="PackedScene" uid="uid://cnbgb07pms7h4" path="res://Assets/Scripts/pumpkin.tscn" id="5_scqq2"]
 [ext_resource type="PackedScene" uid="uid://ddmt8c7maqsqr" path="res://Assets/Scenes/player.tscn" id="9_4m4ls"]
 [ext_resource type="PackedScene" uid="uid://d1hw13jn4ma5y" path="res://Assets/Scripts/double_jump.tscn" id="10_wqmxn"]
@@ -713,6 +714,22 @@ scale = Vector2(2, 2)
 theme_override_fonts/font = ExtResource("4_apo3s")
 text = "0"
 
+[node name="PumpkinIcon" type="TextureRect" parent="UIManager" unique_id=1286607827]
+offset_left = 53.0
+offset_top = 3.0
+offset_right = 156.0
+offset_bottom = 56.0
+texture = ExtResource("5_qm2ms")
+
+[node name="PumpkinDisplay" type="Label" parent="UIManager" unique_id=1932833400]
+offset_left = 85.0
+offset_top = 3.0
+offset_right = 125.0
+offset_bottom = 29.0
+scale = Vector2(2, 2)
+theme_override_fonts/font = ExtResource("4_apo3s")
+text = "0"
+
 [node name="PauseMenu" type="ColorRect" parent="UIManager" unique_id=96468444]
 visible = false
 anchors_preset = 8
@@ -840,7 +857,7 @@ tile_set = SubResource("TileSet_nri1o")
 [node name="Layer 3" type="TileMapLayer" parent="TileMap" unique_id=948109421]
 use_parent_material = true
 position = Vector2(-1, 0)
-tile_map_data = PackedByteArray("AAABAAEAAAABAAcAAAACAAEAAAABAAcAAAADAAEAAAABAAcAAAAEAAEAAAABAAcAAAAFAAEAAAABAAcAAAAGAAEAAAABAAcAAAAHAAEAAAABAAcAAAAIAAEAAAABAAcAAAD//wEAAAABAAcAAAAAAAEAAAABAAcAAAAJAAEAAAABAAcAAAAKAAEAAAABAAcAAAALAAEAAAABAAcAAAAMAAEAAAABAAcAAAANAAEAAAABAAcAAAAOAAEAAAABAAcAAAAPAAEAAAABAAcAAAAQAAEAAAABAAcAAAARAAEAAAABAAcAAAASAAEAAAABAAcAAAATAAEAAAABAAcAAAAUAAEAAAABAAcAAAAVAAEAAAABAAcAAAAWAAEAAAABAAcAAAAXAAEAAAABAAcAAAAYAAEAAAABAAcAAAAZAAEAAAABAAcAAAAaAAEAAAABAAcAAAAbAAEAAAABAAcAAAAcAAEAAAABAAcAAAD+/wEAAAABAAcAAAD9/wEAAAABAAcAAAD8/wEAAAABAAcAAAD7/wEAAAABAAcAAAD6/wEAAAABAAcAAAD5/wEAAAABAAcAAAD4/wEAAAABAAcAAAD3/wEAAAAAAAcAAAACAPr/AQAAAAMAAAADAPr/AQABAAMAAAAEAPr/AQABAAMAAAAFAPr/AQABAAMAAAAGAPr/AQABAAMAAAAHAPr/AQABAAMAAAAIAPr/AQABAAMAAAAJAPr/AQABAAMAAAAKAPr/AQABAAMAAAALAPr/AQABAAMAAAAMAPr/AQABAAMAAAANAPr/AQACAAMAAAAdAAEAAAABAAcAAAAeAAEAAAABAAcAAAAfAAEAAAABAAcAAAAgAAEAAAABAAcAAAAhAAEAAAABAAcAAAAiAAEAAAABAAcAAAAjAAEAAAABAAcAAAAkAAEAAAABAAcAAAAlAAEAAAABAAcAAAAmAAEAAAABAAcAAAAnAAEAAAABAAcAAAAoAAEAAAABAAcAAAApAAEAAAACAAcAAAAiAP7/AAABAAQAAAAjAP3/AAABAAQAAAAkAP3/AAABAAQAAAAlAP3/AAABAAQAAAAmAP3/AAABAAQAAAAnAP3/AAABAAQAAAAnAP7/AAAAAAUAAAAnAP//AAAAAAUAAAAnAAAAAAAAAAUAAAAjAP7/AAABAAUAAAAoAP3/AAACAAQAAAAoAP7/AAACAAUAAAAoAP//AAACAAUAAAAoAAAAAAACAAUAAAA=")
+tile_map_data = PackedByteArray("AAABAAEAAAABAAcAAAACAAEAAAABAAcAAAADAAEAAAABAAcAAAAEAAEAAAABAAcAAAAFAAEAAAABAAcAAAAGAAEAAAABAAcAAAAHAAEAAAABAAcAAAAIAAEAAAABAAcAAAD//wEAAAABAAcAAAAAAAEAAAABAAcAAAAJAAEAAAABAAcAAAAKAAEAAAABAAcAAAALAAEAAAABAAcAAAAMAAEAAAABAAcAAAANAAEAAAABAAcAAAAOAAEAAAABAAcAAAAPAAEAAAABAAcAAAAQAAEAAAABAAcAAAARAAEAAAABAAcAAAASAAEAAAABAAcAAAATAAEAAAABAAcAAAAUAAEAAAABAAcAAAAVAAEAAAABAAcAAAAWAAEAAAABAAcAAAAXAAEAAAABAAcAAAAYAAEAAAABAAcAAAAZAAEAAAABAAcAAAAaAAEAAAABAAcAAAAbAAEAAAABAAcAAAAcAAEAAAABAAcAAAD+/wEAAAABAAcAAAD9/wEAAAABAAcAAAD8/wEAAAABAAcAAAD7/wEAAAABAAcAAAD6/wEAAAABAAcAAAD5/wEAAAABAAcAAAD4/wEAAAABAAcAAAD3/wEAAAAAAAcAAAACAPr/AQAAAAMAAAADAPr/AQABAAMAAAAEAPr/AQABAAMAAAAFAPr/AQABAAMAAAAGAPr/AQABAAMAAAAHAPr/AQABAAMAAAAIAPr/AQABAAMAAAAJAPr/AQABAAMAAAAKAPr/AQABAAMAAAALAPr/AQABAAMAAAAMAPr/AQABAAMAAAANAPr/AQACAAMAAAAdAAEAAAABAAcAAAAeAAEAAAABAAcAAAAfAAEAAAABAAcAAAAgAAEAAAABAAcAAAAhAAEAAAABAAcAAAAiAAEAAAABAAcAAAAjAAEAAAABAAcAAAAkAAEAAAABAAcAAAAlAAEAAAABAAcAAAAmAAEAAAABAAcAAAAnAAEAAAABAAcAAAAoAAEAAAABAAcAAAApAAEAAAABAAcAAAAiAP7/AAABAAYAAAAjAP3/AAABAAQAAAAkAP3/AAABAAcAAAAlAP3/AAABAAQAAAAmAP3/AAABAAQAAAAnAP3/AAABAAQAAAAnAP7/AAAAAAUAAAAnAP//AAAAAAUAAAAnAAAAAAAAAAUAAAAjAP7/AAACAAYAAAAoAP3/AAACAAQAAAAoAP7/AAACAAUAAAAoAP//AAACAAUAAAAoAAAAAAACAAUAAAAiAP3/AAABAAQAAAAhAP3/AAAAAAQAAAAhAP7/AAAAAAYAAAAqAAEAAAACAAcAAAAqAAAAAQADAAQAAAAqAP//AQADAAQAAAAqAP7/AQADAAQAAAAqAP3/AQADAAQAAAAqAPz/AQADAAQAAAAqAPv/AQADAAQAAAAqAPr/AQADAAQAAAAqAPn/AQADAAQAAAAqAPj/AQADAAQAAAAqAPf/AQADAAMAAAA=")
 tile_set = SubResource("TileSet_nri1o")
 
 [node name="Player" parent="TileMap" unique_id=1023615984 instance=ExtResource("9_4m4ls")]
@@ -849,11 +866,19 @@ position = Vector2(37, -11)
 [node name="Goal" parent="TileMap" unique_id=1881132559 instance=ExtResource("12_16tsw")]
 position = Vector2(262, 9)
 
-[node name="Pumpkin" parent="TileMap" unique_id=624885698 groups=["Destructible"] instance=ExtResource("5_scqq2")]
+[node name="Pumpkin" parent="TileMap" unique_id=2144216018 groups=["Destructible"] instance=ExtResource("5_scqq2")]
 position = Vector2(308, 13)
+score = null
 
 [node name="Pumpkin2" parent="TileMap" unique_id=730738896 groups=["Destructible"] instance=ExtResource("5_scqq2")]
-position = Vector2(339, 13)
+position = Vector2(363, 13)
+score = null
+
+[node name="Pumpkin3" parent="TileMap" unique_id=624885698 groups=["Destructible"] instance=ExtResource("5_scqq2")]
+position = Vector2(414, 13)
+
+[node name="Pumpkin4" parent="TileMap" unique_id=1932711529 groups=["Destructible"] instance=ExtResource("5_scqq2")]
+position = Vector2(474, 12)
 
 [node name="Double_Jump" parent="TileMap" unique_id=24100833 instance=ExtResource("10_wqmxn")]
 position = Vector2(596, 10)

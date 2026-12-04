@@ -157,7 +157,7 @@ jump_power = 8.0
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1762089086]
 offset = Vector2(0, -15)
 zoom = Vector2(3, 3)
-limit_left = -175
+limit_left = 0
 limit_bottom = 40
 
 [node name="PlayerAnimator" type="Node2D" parent="." unique_id=1236990081 node_paths=PackedStringArray("player_controller", "animation_player", "sprite")]
