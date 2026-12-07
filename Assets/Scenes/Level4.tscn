@@ -591,40 +591,40 @@ position = Vector2(277, -597)
 [node name="GhostPlatform3" parent="." unique_id=129507019 instance=ExtResource("7_vpc0j")]
 position = Vector2(194, -564)
 
-[node name="Pumpkin" parent="." unique_id=624885698 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin" parent="." unique_id=624885698 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(111, -51)
 
-[node name="Pumpkin2" parent="." unique_id=1891634796 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin2" parent="." unique_id=1891634796 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(371, -180)
 
-[node name="Pumpkin3" parent="." unique_id=1610956107 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin3" parent="." unique_id=1610956107 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(134, -211)
 
-[node name="Pumpkin4" parent="." unique_id=1538323570 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin4" parent="." unique_id=1538323570 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(467, -277)
 
-[node name="Pumpkin5" parent="." unique_id=1357679956 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin5" parent="." unique_id=1357679956 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(278, -340)
 
-[node name="Pumpkin6" parent="." unique_id=282688179 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin6" parent="." unique_id=282688179 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(40, -357)
 
-[node name="Pumpkin7" parent="." unique_id=1349393553 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin7" parent="." unique_id=1349393553 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(230, -564)
 
-[node name="Pumpkin8" parent="." unique_id=1379289791 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin8" parent="." unique_id=1379289791 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(318, -532)
 
-[node name="Pumpkin9" parent="." unique_id=1634817051 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin9" parent="." unique_id=1634817051 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(374, -589)
 
-[node name="Pumpkin10" parent="." unique_id=142074179 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin10" parent="." unique_id=142074179 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(639, -432)
 
-[node name="Pumpkin11" parent="." unique_id=2092243293 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin11" parent="." unique_id=2092243293 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(660, -298)
 
-[node name="Pumpkin12" parent="." unique_id=1180393348 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin12" parent="." unique_id=1180393348 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(684, -297)
 
 [node name="Enemy_1" parent="." unique_id=853091145 instance=ExtResource("11_n350r")]
@@ -663,10 +663,10 @@ position = Vector2(281, -300)
 [node name="FallingSpike6" parent="." unique_id=151549691 instance=ExtResource("12_dudrf")]
 position = Vector2(376, -333)
 
-[node name="Pumpkin13" parent="." unique_id=340697193 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin13" parent="." unique_id=340697193 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(644, -19)
 
-[node name="Pumpkin14" parent="." unique_id=333396812 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin14" parent="." unique_id=333396812 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(598, -19)
 
 [node name="Enemy_7" parent="." unique_id=794103966 instance=ExtResource("11_n350r")]
@@ -687,25 +687,25 @@ position = Vector2(495, -183)
 [node name="Spikes3" parent="." unique_id=905356750 instance=ExtResource("9_psbrp")]
 position = Vector2(204, -247)
 
-[node name="Pumpkin15" parent="." unique_id=1622979459 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin15" parent="." unique_id=1622979459 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(875, -116)
 
-[node name="Pumpkin16" parent="." unique_id=1378831185 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin16" parent="." unique_id=1378831185 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(853, -292)
 
-[node name="Pumpkin17" parent="." unique_id=329233031 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin17" parent="." unique_id=329233031 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(964, -356)
 
-[node name="Pumpkin18" parent="." unique_id=1560783214 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin18" parent="." unique_id=1560783214 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(1080, -180)
 
-[node name="Pumpkin19" parent="." unique_id=1384494177 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin19" parent="." unique_id=1384494177 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(1081, -420)
 
-[node name="Pumpkin20" parent="." unique_id=983323812 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin20" parent="." unique_id=983323812 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(779, -532)
 
-[node name="Pumpkin21" parent="." unique_id=533692030 instance=ExtResource("10_ej3ih")]
+[node name="Pumpkin21" parent="." unique_id=533692030 groups=["Destructible"] instance=ExtResource("10_ej3ih")]
 position = Vector2(721, -532)
 
 [node name="Coin" parent="." unique_id=1809917441 instance=ExtResource("13_ej3ih")]

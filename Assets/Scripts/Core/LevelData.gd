@@ -7,6 +7,7 @@ const LEVEL_BOUNDS := {
 	"Level2": Rect2i(-162, -190, 655, 200),
 	"Level3": Rect2i(0, -190, 1500, 650),
 	"Level4": Rect2i(0, -190, 1190, 700),
+	"Level5": Rect2i(50, -300, 1190, 700)
 }
 
 
