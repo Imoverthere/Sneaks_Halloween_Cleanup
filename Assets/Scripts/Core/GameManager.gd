@@ -12,7 +12,7 @@ var current_checkpoint : Checkpoint
 var pause_menu
 var win_screen
 var score_label
-var can_double_jump : bool = true
+var can_double_jump : bool = false
 
 var player: PlayerController
 var damage_taken = 0
