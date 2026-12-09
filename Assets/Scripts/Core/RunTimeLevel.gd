@@ -34,7 +34,6 @@ func apply_camera_bounds():
 			camera.limit_right = bounds.end.x
 			camera.limit_bottom = bounds.end.y
 			camera.reset_smoothing()
-			print("Camera bounds set for ", level_name, ": ", bounds)
 		else:
 			print("Warning: Camera2D not found on Player")
 	else:
@@ -54,8 +53,6 @@ func set_values():
 				print("Warning: Node has null score: ", node.name)
 		if node is Knight:
 			max_enemies += 1
-		if "Knight" in node.name or "Enemy" in node.name:
-			print("Found enemy node: ", node.name, " | Script: ", node.get_script(), " | Is Knight: ", node is Knight)
 
 func beat_level():
 	LevelData.generate_level(LevelData.level_dic[level_name]["unlocks"])

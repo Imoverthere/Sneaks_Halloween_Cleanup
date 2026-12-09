@@ -68,11 +68,9 @@ func attack():
 	$PlayerAnimator.animation_player.play("Attack")
 	
 	var overlapping_objects = $PlayerAnimator/Sprite2D/SwordHit.get_overlapping_areas()
-	print("Overlapping areas: ", overlapping_objects)
 	
 	for area in overlapping_objects:
 		var parent = area.get_parent()
-		print("Area: ", area.name, " | Parent: ", parent.name, " | Has die: ", parent.has_method("die"))
 		
 		if parent.has_method("die"):
 			parent.die()

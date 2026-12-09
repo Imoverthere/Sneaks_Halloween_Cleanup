@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://dxp7cimyqarwo"]
 
 [ext_resource type="Script" uid="uid://bqxf3i4alcu10" path="res://Assets/Scripts/ui_manager.gd" id="1_atix8"]
+[ext_resource type="Script" uid="uid://dmhvb7qyi3tgu" path="res://Assets/Scripts/Core/RunTimeLevel.gd" id="1_f838e"]
 [ext_resource type="Texture2D" uid="uid://dvcrkfqf81am7" path="res://Assets/Sprites/Hitless.png" id="2_4btgr"]
 [ext_resource type="FontFile" uid="uid://p3t0ggwmpt1q" path="res://Assets/Fonts/Cairopixel.ttf" id="3_kqe16"]
 [ext_resource type="Texture2D" uid="uid://dn5o53wdxl7dv" path="res://Assets/Sprites/pumpkin.png" id="4_t3217"]
@@ -415,6 +416,7 @@ sources/1 = SubResource("TileSetAtlasSource_w6w15")
 sources/2 = SubResource("TileSetAtlasSource_rx2iy")
 
 [node name="Level5" type="Node2D" unique_id=2146433714]
+script = ExtResource("1_f838e")
 
 [node name="UIManager" type="CanvasLayer" parent="." unique_id=410332292]
 process_mode = 3

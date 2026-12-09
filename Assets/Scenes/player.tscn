@@ -10,26 +10,26 @@ length = 0.4
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("PlayerAnimator/Sprite2D:region_rect")
-tracks/0/interp = 0
+tracks/0/path = NodePath(".:attacking")
+tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 0,
-"values": [Rect2(16, 32, 16, 16), Rect2(48, 32, 17.583946, 16), Rect2(80, 32, 16.4077, 17.10878), Rect2(0, 0, 16.408, 17.109)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath(".:attacking")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
 "times": PackedFloat32Array(0.4),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PlayerAnimator/Sprite2D:region_rect")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Rect2(16, 32, 21, 16), Rect2(48, 34, 23, 16), Rect2(80, 34, 21, 21), Rect2(0, 0, 16, 16)]
 }
 
 [sub_resource type="Animation" id="Animation_08ct4"]
@@ -175,6 +175,7 @@ speed_scale = 1.5
 [node name="Sprite2D" type="Sprite2D" parent="PlayerAnimator" unique_id=1085740495]
 position = Vector2(4.172325e-07, -8)
 texture = ExtResource("3_23lac")
+offset = Vector2(5, 0)
 region_enabled = true
 region_rect = Rect2(16, 0, 16, 16)
 

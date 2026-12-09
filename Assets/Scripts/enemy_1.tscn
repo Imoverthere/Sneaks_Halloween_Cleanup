@@ -89,7 +89,7 @@ region_enabled = true
 region_rect = Rect2(0, 17.285318, 13.468, 13.714682)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=319761889]
-visibility_layer = 3
+visibility_layer = 7
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_xhnv2")
 
