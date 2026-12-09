@@ -175,7 +175,6 @@ speed_scale = 1.5
 [node name="Sprite2D" type="Sprite2D" parent="PlayerAnimator" unique_id=1085740495]
 position = Vector2(4.172325e-07, -8)
 texture = ExtResource("3_23lac")
-offset = Vector2(5, 0)
 region_enabled = true
 region_rect = Rect2(16, 0, 16, 16)
 
