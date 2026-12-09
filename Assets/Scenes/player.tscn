@@ -140,11 +140,11 @@ _data = {
 size = Vector2(11.167435, 13)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fxe0o"]
-radius = 6.0
+radius = 4.957649
 height = 16.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xhnv2"]
-radius = 6.0
+radius = 4.8842163
 height = 16.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1023615984]
